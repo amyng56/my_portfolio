@@ -23,7 +23,7 @@ export const profile = {
     '"Good software is clear, reliable, and easy to change — and AI should make it more so, not less."',
   about: [
     "Hi, I'm Amy — a software developer who started in QA automation and grew into full stack development. I care about software that works, and about the tests and structure that keep it working.",
-    'Today I own end-to-end delivery of a company-wide sales platform: back office, field-sales web app, and integrations with ERP, HR, single sign-on and Power BI. I also helped move my team from PHP to a modern TypeScript stack, and introduced AI-assisted development standards so AI-generated code stays consistent and reviewable.',
+    'Today I own end-to-end delivery of a company-wide sales platform: back office, field-sales web app, and integrations with ERP, HR and single sign-on. I also helped move my team from PHP to a modern TypeScript stack, and introduced AI-assisted development standards so AI-generated code stays consistent and reviewable.',
   ],
 }
 
@@ -55,7 +55,7 @@ export const experiences = [
     points: [
       'Own end-to-end delivery of a company-wide sales platform that replaces an outsourced system: a back office for head office and regional markets, plus a web app for field sales teams.',
       'Moved field sales from native mobile apps to a browser app, so updates reach the sales force immediately instead of waiting on app-store releases.',
-      'Connected the platform to the ERP (Microsoft Dynamics NAV), HR, single sign-on and Power BI, giving management one consistent view of sales data.',
+      'Connected the platform to the ERP (Microsoft Dynamics NAV), HR and single sign-on.',
       'Maintain the master data hub that feeds ERP data to business apps, and support the trademark and sample-inventory systems.',
       'Helped move the team from PHP to a modern TypeScript stack and introduced AI-assisted development standards that keep AI-generated code consistent and reviewable.',
       'Initiated and built an AI meeting-notes tool, then handed it over to a colleague to run.',
@@ -181,7 +181,7 @@ export const stats = [
 
 export const marqueeItems = [
   'TypeScript', 'React', 'Node.js', 'AI-Assisted Development', 'Laravel', 'PHP',
-  'Dynamics NAV', 'Power BI', 'SSO', 'Chrome Extensions', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python',
+  'Dynamics NAV', 'SSO', 'Chrome Extensions', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python',
 ]
 
 const careerLines = experiences.flatMap((e, i) => [
@@ -220,7 +220,7 @@ export const terminalCommands = {
     { c:'t-o', v:'    A company-wide sales platform, from back office to field app.' },
     { c:'t-o', v:'' },
     { c:'t-b', v:'✅  Connects systems' },
-    { c:'t-o', v:'    Dynamics NAV, HR, SSO and Power BI — one view of the data.' },
+    { c:'t-o', v:'    Dynamics NAV, HR and SSO, all wired into one platform.' },
     { c:'t-o', v:'' },
     { c:'t-b', v:'✅  Uses AI with discipline' },
     { c:'t-o', v:'    Standards that keep AI-generated code consistent and reviewable.' },
@@ -247,7 +247,7 @@ export const terminalCommands = {
   skills: () => [
     { c:'t-a', v:'Tech Stack:' },
     ...skillGroups.map(g => ({ c:'t-o', v:`  ${g.cat.padEnd(16)}→  ${g.items.map(i => i.name).join(', ')}` })),
-    { c:'t-o', v:'  Integrations    →  Microsoft Dynamics NAV, SSO, Power BI' },
+    { c:'t-o', v:'  Integrations    →  Microsoft Dynamics NAV, SSO' },
   ],
   projects: () => [
     { c:'t-a', v:'Side Projects:' },
