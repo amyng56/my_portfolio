@@ -103,6 +103,7 @@ export const experiences = [
   },
 ]
 
+// icon: devicon name (devicon.dev). Items without an icon show as text tags.
 export const skillGroups = [
   {
     cat: 'Frontend',
@@ -110,6 +111,7 @@ export const skillGroups = [
       { name: 'TypeScript',  icon: 'typescript',  color: '#3178c6' },
       { name: 'JavaScript',  icon: 'javascript',  color: '#f7df1e' },
       { name: 'React',       icon: 'react',       color: '#61dafb' },
+      { name: 'Next.js',     icon: 'nextjs',      color: '#888888' },
       { name: 'Redux',       icon: 'redux',       color: '#764abc' },
       { name: 'HTML',        icon: 'html5',       color: '#e34f26' },
       { name: 'CSS',         icon: 'css3',        color: '#1572b6' },
@@ -120,12 +122,13 @@ export const skillGroups = [
   {
     cat: 'Backend',
     items: [
-      { name: 'Node.js',     icon: 'nodejs',      color: '#339933' },
-      { name: 'Express',     icon: 'express',     color: '#444444', variant: 'original' },
       { name: 'PHP',         icon: 'php',         color: '#777bb4' },
       { name: 'Laravel',     icon: 'laravel',     color: '#ff2d20' },
+      { name: 'Node.js',     icon: 'nodejs',      color: '#339933' },
+      { name: 'Express',     icon: 'express',     color: '#888888', variant: 'original' },
+      { name: 'tRPC',        icon: 'trpc',        color: '#398ccb' },
       { name: 'Python',      icon: 'python',      color: '#3776ab' },
-      { name: 'Django',      icon: 'django',      color: '#092e20' },
+      { name: 'Django',      icon: 'django',      color: '#2ba977' },
       { name: 'Golang',      icon: 'go',          color: '#00add8' },
       { name: 'Java',        icon: 'java',        color: '#f89820' },
     ],
@@ -134,21 +137,31 @@ export const skillGroups = [
     cat: 'Database',
     items: [
       { name: 'MySQL',       icon: 'mysql',       color: '#4479a1' },
-      { name: 'MongoDB',     icon: 'mongodb',     color: '#47a248' },
       { name: 'Redis',       icon: 'redis',       color: '#dc382d' },
+      { name: 'MongoDB',     icon: 'mongodb',     color: '#47a248' },
+      { name: 'Prisma',      icon: 'prisma',      color: '#5a67d8' },
     ],
   },
   {
     cat: 'Testing & Tools',
     items: [
-      { name: 'Cypress',        icon: 'cypressio',     color: '#17202c' },
-      { name: 'Git',            icon: 'git',           color: '#f05032' },
-      { name: 'GitHub',         icon: 'github',        color: '#181717' },
-      { name: 'Docker',         icon: 'docker',        color: '#2496ed' },
-      { name: 'Postman',        icon: 'postman',       color: '#ff6c37' },
-      { name: 'Linux',          icon: 'linux',         color: '#fcc624' },
-      { name: 'Apache Airflow', icon: 'apacheairflow', color: '#017cee' },
-      { name: 'VS Code',        icon: 'vscode',        color: '#007acc' },
+      { name: 'Cypress',            icon: 'cypressio',         color: '#69d3a7' },
+      { name: 'Playwright',         icon: 'playwright',        color: '#2ead33' },
+      { name: 'Vitest',             icon: 'vitest',            color: '#6e9f18' },
+      { name: 'Git',                icon: 'git',               color: '#f05032' },
+      { name: 'Linux',              icon: 'linux',             color: '#fcc624' },
+      { name: 'Docker',             icon: 'docker',            color: '#2496ed' },
+      { name: 'Cloudflare Workers', icon: 'cloudflareworkers', color: '#f38020' },
+      { name: 'Apache Airflow',     icon: 'apacheairflow',     color: '#017cee' },
+      { name: 'Chrome Extensions',  icon: 'chrome',            color: '#4285f4' },
+    ],
+  },
+  {
+    cat: 'Integrations',
+    items: [
+      { name: 'Microsoft Dynamics NAV' },
+      { name: 'Single Sign-On (SSO)' },
+      { name: 'REST APIs' },
     ],
   },
 ]
@@ -250,7 +263,6 @@ export const terminalCommands = {
   skills: () => [
     { c:'t-a', v:'Tech Stack:' },
     ...skillGroups.map(g => ({ c:'t-o', v:`  ${g.cat.padEnd(16)}→  ${g.items.map(i => i.name).join(', ')}` })),
-    { c:'t-o', v:'  Integrations    →  Microsoft Dynamics NAV, SSO' },
   ],
   projects: () => [
     { c:'t-a', v:'Side Projects:' },

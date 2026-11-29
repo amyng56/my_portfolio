@@ -389,6 +389,7 @@ export function Skills() {
               >
                 {g.cat}
               </div>
+              {g.items.every((item) => item.icon) ? (
               <div
                 className="grid"
                 style={{
@@ -399,6 +400,24 @@ export function Skills() {
                   <SkillCard key={item.name} {...item} />
                 ))}
               </div>
+              ) : (
+              <div className="flex flex-wrap gap-2 p-5">
+                {g.items.map((item) => (
+                  <span
+                    key={item.name}
+                    className="font-mono uppercase px-3 py-1.5"
+                    style={{
+                      fontSize: ".65rem",
+                      letterSpacing: ".1em",
+                      color: "var(--ink2)",
+                      border: "1px solid var(--border)",
+                    }}
+                  >
+                    {item.name}
+                  </span>
+                ))}
+              </div>
+              )}
             </div>
           ))}
         </div>

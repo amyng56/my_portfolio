@@ -542,12 +542,12 @@ const WIN_CONTENT = {
         <div style="margin-bottom:1.5rem">
           ${WC.label(esc(g.cat))}
           <div style="display:flex;flex-wrap:wrap;gap:.5rem">
-            ${g.items.map(({icon,name,color,variant='plain'})=>`
+            ${g.items.map(({icon,name,color,variant='plain'})=> icon ? `
               <div class="skill-card-item" style="--c:${color}">
                 <i class="devicon-${icon}-${variant}"></i>
                 <span>${esc(name)}</span>
               </div>
-            `).join('')}
+            ` : WC.tag(esc(name))).join('')}
           </div>
         </div>
       `).join('')}
