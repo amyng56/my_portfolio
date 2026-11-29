@@ -1,335 +1,291 @@
-import {
-    backend,
-    creator,
-    web,
-    php,
-    python,
-    java,
-    golang,
-    html,
-    css,
-    javascript,
-    laravel,
-    django,
-    reactjs,
-    redux,
-    react_query,
-    expressjs,
-    nodejs,
-    bootstrap,
-    tailwind,
-    mysql,
-    mongodb,
-    redis,
-    cypress,
-    sikulix,
-    git,
-    sourcetree,
-    laragon,
-    xampp,
-    mysqlworkbench,
-    winscp,
-    postman,
-    scenebuilder,
-    docker,
-    apacheairflow,
-    stampede,
-    malaysia,
-    fanamylms,
-    dreamscape,
-    museumSimulator,
-} from "../assets";
+// ─────────────────────────────────────────────────────────────
+//  ALL portfolio content lives in this file.
+//  The scroll page, the desktop windows, the resume window and
+//  both terminals read from here — edit once, updates everywhere.
+// ─────────────────────────────────────────────────────────────
+
+export const profile = {
+  firstName: 'Amy',
+  lastName:  'Ng',
+  name:      'Amy Ng',
+  title:     'Software Developer',
+  location:  'Malaysia',
+  email:     'amyng.zip@gmail.com',
+  github:    'https://github.com/amyng56',
+  githubLabel: 'github.com/amyng56',
+  // Set to true to show the "Open to work" badges
+  openToWork: false,
+  // Rotating typewriter roles in the hero
+  roles: ['Software Developer', 'Full Stack Developer', 'AI-Assisted Development', 'System Integration'],
+  heroTagline:
+    'Building company-wide business platforms end to end — from ERP integrations to browser apps for field teams — with AI as a disciplined part of the workflow.',
+  quote:
+    '"Good software is clear, reliable, and easy to change — and AI should make it more so, not less."',
+  about: [
+    "Hi, I'm Amy — a software developer who started in QA automation and grew into full stack development. I care about software that works, and about the tests and structure that keep it working.",
+    'Today I own end-to-end delivery of a company-wide sales platform: back office, field-sales web app, and integrations with ERP, HR, single sign-on and Power BI. I also helped move my team from PHP to a modern TypeScript stack, and introduced AI-assisted development standards so AI-generated code stays consistent and reviewable.',
+  ],
+}
 
 export const navLinks = [
-    {
-        id: "about",
-        title: "About",
-    },
-    {
-        id: "work",
-        title: "Work",
-    },
-    {
-        id: "contact",
-        title: "Contact",
-    },
-];
+  { id: 'about',      label: 'About' },
+  { id: 'experience', label: 'Experience' },
+  { id: 'skills',     label: 'Skills' },
+  { id: 'projects',   label: 'Projects' },
+  { id: 'contact',    label: 'Contact' },
+]
 
 export const services = [
-    {
-        title: "Web Developer",
-        icon: web,
-    },
-    {
-        title: "Full Stack Developer",
-        icon: backend,
-    },
-    {
-        title: "Quality Assurance Engineer",
-        icon: creator,
-    },
-];
+  { num: '01', title: 'Full Stack Development',  badge: 'Full Stack'  },
+  { num: '02', title: 'AI-Assisted Development', badge: 'AI'          },
+  { num: '03', title: 'System Integration',      badge: 'ERP · SSO'   },
+  { num: '04', title: 'QA & Test Automation',    badge: 'QA'          },
+]
 
-export const technologies = [
-    {
-        category: "Frontend",
-        list: [
-            {
-                name: "HTML",
-                icon: html,
-            },
-            {
-                name: "CSS",
-                icon: css,
-            },
-            {
-                name: "JavaScript",
-                icon: javascript,
-            },
-            {
-                name: "React JS",
-                icon: reactjs,
-            },
-            {
-                name: "Redux Toolkit",
-                icon: redux,
-            },
-            {
-                name: "React Query",
-                icon: react_query,
-            },
-            {
-                name: "Bootstrap",
-                icon: bootstrap,
-            },
-            {
-                name: "Tailwind CSS",
-                icon: tailwind,
-            },
-        ],
-    },
-    {
-        category: "Backend",
-        list: [
-            {
-                name: "PHP",
-                icon: php,
-            },
-            {
-                name: "Python",
-                icon: python,
-            },
-            {
-                name: "Java",
-                icon: java,
-            },
-            {
-                name: "Node JS",
-                icon: nodejs,
-            },
-            {
-                name: "Express JS",
-                icon: expressjs,
-            },
-            {
-                name: "Django",
-                icon: django,
-            },
-            {
-                name: "Laravel",
-                icon: laravel,
-            },
-            {
-                name: "Golang",
-                icon: golang,
-            },
-        ],
-    },
-    {
-        category: "DBMS",
-        list: [
-            {
-                name: "MySQL",
-                icon: mysql,
-            },
-            {
-                name: "MongoDB",
-                icon: mongodb,
-            },
-            {
-                name: "Redis",
-                icon: redis,
-            },
-        ],
-    },
-];
-
-export const automationTesting = [
-    {
-        name: "Cypress",
-        icon: cypress,
-    },
-    {
-        name: "SikuliX",
-        icon: sikulix,
-    },
-];
-
-export const devTools = [
-    {
-        name: "git",
-        icon: git,
-    },
-    {
-        name: "SourceTree",
-        icon: sourcetree,
-    },
-    {
-        name: "Laragon",
-        icon: laragon,
-    },
-    {
-        name: "Xampp",
-        icon: xampp,
-    },
-    {
-        name: "MySQL Workbench",
-        icon: mysqlworkbench,
-    },
-    {
-        name: "WinSCP",
-        icon: winscp,
-    },
-    {
-        name: "Postman",
-        icon: postman,
-    },
-    {
-        name: "SceneBuilder",
-        icon: scenebuilder,
-    },
-    {
-        name: "Docker",
-        icon: docker,
-    },
-    {
-        name: "Apache Airflow",
-        icon: apacheairflow,
-    },
-];
+// TODO: fill in YSQ location and start month/year below.
+const YSQ_START    = 'Start month/year'
+const YSQ_LOCATION = 'Location'
 
 export const experiences = [
-    {
-        title: "Automation QA @ Software Developer Intern ",
-        company_name: "Stampede Solution Sdn. Bhd.",
-        icon: stampede,
-        iconBg: "#E6DEDD",
-        country: "Malaysia",
-        countryIcon: malaysia,
-        date: "Aug 2020 – Feb 2021",
-        points: [
-            "Conducted manual testing, reported issues using Redmine, maintained detailed documentation and facilitated efficient communication with development teams for resolution.",
-            "Designed comprehensive test plans, scenarios, scripts, and procedures for given testing coverage to establish a structured framework for systematic testing processes.",
-            "Researched and compared automation tools (SikuliX, Nightwatch.js and Cypress) for regression tests.",
-            "Implemented automated regression testing using Cypress (Node,js, JavaScript) for company’s product, covering planning, running, debugging, packaging, documentation, and maintenance.",
-            "Transitioned to Software Development department, actively participated in troubleshooting and resolving bugs, adapted MVC concept through Laravel framework, developed effective use of Git commands.",
-        ],
-    },
-    {
-        title: "Software Engineer L1 (Part-time)",
-        company_name: "Stampede Solution Sdn. Bhd.",
-        icon: stampede,
-        iconBg: "#E6DEDD",
-        country: "Malaysia",
-        countryIcon: malaysia,
-        date: "Jul 2021 – Sep 2021",
-        points: [
-            "Analyzed and debugged existing code to fix the raised software issues. (PHP, SQL)",
-            "Improved software security by implementing validation and sanitization of user inputs to prevent security vulnerabilities like Cross-Site Scripting (XSS).",
-        ],
-    },
-    {
-        title: "Software Engineer L1",
-        company_name: "Stampede Solution Sdn. Bhd.",
-        icon: stampede,
-        iconBg: "#E6DEDD",
-        country: "Malaysia",
-        countryIcon: malaysia,
-        date: "Apr 2022 – Aug 2023",
-        points: [
-            "Collaborated with cross-functional teams in an Agile environment to identify requirements, implemented new functionalities and continuous bug fixes as part of Full Stack Development in employing PHP Laravel framework for backend and frontend technologies including libraries like Bootstrap and DevExpress.",
-            "Developed and maintained APIs to integrate multiple systems in collaboration with other developers.",
-            "Created and optimized scheduled jobs for automated processes to streamline operational tasks using cron and Laravel Scheduler based on performance.",
-            "Maintained databases by writing and optimizing SQL queries to ensure data integrity and database performance.",
-            "Integrated with Redis for efficient data caching and storage.",
-            "Implemented dynamic user interface using Handlebars templating engine.",
-            "Provided support for Linux-based servers and utilized WinSCP to address end-user issues to deployed applications like implementing error handling and logging mechanisms.",
-        ],
-    },
-];
+  {
+    date: `${YSQ_START} – Present`,
+    title: 'Software Developer',
+    company: 'YSQ International',
+    country: YSQ_LOCATION,
+    summary: 'Company-wide sales platform, ERP integrations, TypeScript migration, AI-assisted development standards.',
+    points: [
+      'Own end-to-end delivery of a company-wide sales platform that replaces an outsourced system: a back office for head office and regional markets, plus a web app for field sales teams.',
+      'Moved field sales from native mobile apps to a browser app, so updates reach the sales force immediately instead of waiting on app-store releases.',
+      'Connected the platform to the ERP (Microsoft Dynamics NAV), HR, single sign-on and Power BI, giving management one consistent view of sales data.',
+      'Maintain the master data hub that feeds ERP data to business apps, and support the trademark and sample-inventory systems.',
+      'Helped move the team from PHP to a modern TypeScript stack and introduced AI-assisted development standards that keep AI-generated code consistent and reviewable.',
+      'Initiated and built an AI meeting-notes tool, then handed it over to a colleague to run.',
+    ],
+  },
+  {
+    date: 'Apr 2022 – Aug 2023',
+    title: 'Software Engineer L1',
+    company: 'Stampede Solution Sdn. Bhd.',
+    country: 'Malaysia 🇲🇾',
+    summary: 'Full stack Laravel development, APIs, Redis caching, SQL optimisation, scheduled jobs.',
+    points: [
+      'Full stack development in Agile teams — new features and bug fixes using PHP Laravel, Bootstrap and DevExpress.',
+      'Developed and maintained APIs integrating multiple systems with cross-functional teams.',
+      'Created and optimised scheduled jobs using cron and Laravel Scheduler for automated processes.',
+      'Integrated Redis for efficient data caching; maintained databases with optimised SQL queries.',
+      'Implemented dynamic UIs with Handlebars; supported Linux-based servers, adding error handling and logging.',
+    ],
+  },
+  {
+    date: 'Jul 2021 – Sep 2021',
+    title: 'Software Engineer L1 (Part-time)',
+    company: 'Stampede Solution Sdn. Bhd.',
+    country: 'Malaysia 🇲🇾',
+    summary: 'PHP/SQL debugging and XSS security fixes.',
+    points: [
+      'Analysed and debugged existing PHP/SQL code to resolve raised software issues.',
+      'Improved security via input validation and sanitisation to prevent XSS vulnerabilities.',
+    ],
+  },
+  {
+    date: 'Aug 2020 – Feb 2021',
+    title: 'Automation QA & Software Developer Intern',
+    company: 'Stampede Solution Sdn. Bhd.',
+    country: 'Malaysia 🇲🇾',
+    summary: 'Manual testing, test plans, Cypress regression automation, Laravel development.',
+    points: [
+      'Conducted manual testing, reported issues via Redmine, and designed comprehensive test plans and scenarios.',
+      'Researched automation tools (SikuliX, Nightwatch.js, Cypress) and implemented automated regression testing with Cypress.',
+      'Transitioned to the Software Development team — bug fixes and the Laravel MVC pattern.',
+    ],
+  },
+]
+
+export const skillGroups = [
+  {
+    cat: 'Frontend',
+    items: [
+      { name: 'TypeScript',  icon: 'typescript',  color: '#3178c6' },
+      { name: 'JavaScript',  icon: 'javascript',  color: '#f7df1e' },
+      { name: 'React',       icon: 'react',       color: '#61dafb' },
+      { name: 'Redux',       icon: 'redux',       color: '#764abc' },
+      { name: 'HTML',        icon: 'html5',       color: '#e34f26' },
+      { name: 'CSS',         icon: 'css3',        color: '#1572b6' },
+      { name: 'Tailwind',    icon: 'tailwindcss', color: '#06b6d4' },
+      { name: 'Bootstrap',   icon: 'bootstrap',   color: '#7952b3' },
+    ],
+  },
+  {
+    cat: 'Backend',
+    items: [
+      { name: 'Node.js',     icon: 'nodejs',      color: '#339933' },
+      { name: 'Express',     icon: 'express',     color: '#444444', variant: 'original' },
+      { name: 'PHP',         icon: 'php',         color: '#777bb4' },
+      { name: 'Laravel',     icon: 'laravel',     color: '#ff2d20' },
+      { name: 'Python',      icon: 'python',      color: '#3776ab' },
+      { name: 'Django',      icon: 'django',      color: '#092e20' },
+      { name: 'Golang',      icon: 'go',          color: '#00add8' },
+      { name: 'Java',        icon: 'java',        color: '#f89820' },
+    ],
+  },
+  {
+    cat: 'Database',
+    items: [
+      { name: 'MySQL',       icon: 'mysql',       color: '#4479a1' },
+      { name: 'MongoDB',     icon: 'mongodb',     color: '#47a248' },
+      { name: 'Redis',       icon: 'redis',       color: '#dc382d' },
+    ],
+  },
+  {
+    cat: 'Testing & Tools',
+    items: [
+      { name: 'Cypress',        icon: 'cypressio',     color: '#17202c' },
+      { name: 'Git',            icon: 'git',           color: '#f05032' },
+      { name: 'GitHub',         icon: 'github',        color: '#181717' },
+      { name: 'Docker',         icon: 'docker',        color: '#2496ed' },
+      { name: 'Postman',        icon: 'postman',       color: '#ff6c37' },
+      { name: 'Linux',          icon: 'linux',         color: '#fcc624' },
+      { name: 'Apache Airflow', icon: 'apacheairflow', color: '#017cee' },
+      { name: 'VS Code',        icon: 'vscode',        color: '#007acc' },
+    ],
+  },
+]
+
+// Plain-text skill list (resume window + terminal)
+export const skillList = skillGroups.flatMap(g => g.items.map(i => i.name))
 
 export const projects = [
-    {
-        name: "Dreamscape",
-        description:
-            "A dynamic web application that enables users to record and share their dreams, incorporating AI concepts for visualization and interpretion.",
-        tags: [
-            {
-                name: "MERN",
-                color: "blue-text-gradient",
-            },
-            {
-                name: "MongoDB",
-                color: "green-text-gradient",
-            },
-            {
-                name: "OpenAI",
-                color: "pink-text-gradient",
-            },
-        ],
-        image: dreamscape,
-        source_code_link: "https://github.com/amyng56/dreamscape",
-    },
-    {
-        name: "Fanamy LMS",
-        description:
-            "A web application designed to streamline the teaching and learning experience. Tailored for teachers, guardians, and young learners, it provides a systematic approach to teaching, assistance, and learning.",
-        tags: [
-            {
-                name: "Django",
-                color: "blue-text-gradient",
-            },
-            {
-                name: "React",
-                color: "green-text-gradient",
-            },
-            {
-                name: "Redux",
-                color: "pink-text-gradient",
-            },
-        ],
-        image: fanamylms,
-        source_code_link: "https://github.com/amyng56/FANAMY-LMS",
-    },
-    {
-        name: "Museum Simulator",
-        description:
-            "A multithreaded program to simulate operations of a museum.",
-        tags: [
-            {
-                name: "JavaFX",
-                color: "blue-text-gradient",
-            },
-            {
-                name: "SceneBuilder",
-                color: "green-text-gradient",
-            },
-            {
-                name: "Concurrent_Programming",
-                color: "pink-text-gradient",
-            },
-        ],
-        image: museumSimulator,
-        source_code_link: "https://github.com/ashleychong/Concurrent-Museum-Simulator",
-    },
-];
+  {
+    num: '01',
+    name: 'Dreamscape',
+    short: 'MERN + OpenAI dream journal',
+    desc: 'A web application for recording and sharing dreams, using AI to visualise and interpret them. Built on the MERN stack with OpenAI integration.',
+    tags: ['MERN', 'MongoDB', 'OpenAI', 'React'],
+    github: 'https://github.com/amyng56/dreamscape',
+    live: null,
+  },
+  {
+    num: '02',
+    name: 'Fanamy LMS',
+    short: 'Django + React learning management system',
+    desc: 'A learning management system for teachers, guardians and young learners, giving a systematic way to teach, assist and track learning.',
+    tags: ['Django', 'React', 'Redux', 'Python'],
+    github: 'https://github.com/amyng56/FANAMY-LMS',
+    live: null,
+  },
+  {
+    num: '03',
+    name: 'Museum Simulator',
+    short: 'JavaFX multithreaded simulation',
+    desc: "A multithreaded program simulating a museum's operations — visitors, entrances and exhibits running concurrently with Java's concurrency model and JavaFX.",
+    tags: ['JavaFX', 'SceneBuilder', 'Concurrency', 'Java'],
+    github: 'https://github.com/ashleychong/Concurrent-Museum-Simulator',
+    live: null,
+  },
+]
+
+export const stats = [
+  ['3+', 'Years exp.'],
+  [`${skillList.length}+`, 'Technologies'],
+  [String(projects.length), 'Side projects'],
+]
+
+export const marqueeItems = [
+  'TypeScript', 'React', 'Node.js', 'AI-Assisted Development', 'Laravel', 'PHP',
+  'Dynamics NAV', 'Power BI', 'SSO', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python', 'Django',
+]
+
+const careerLines = experiences.flatMap((e, i) => [
+  ...(i ? [{ c:'t-o', v:'' }] : []),
+  { c:'t-b', v:`  ${e.date}  ·  ${e.title}` },
+  { c:'t-m', v:`  ${e.company} — ${e.summary}` },
+])
+
+export const terminalCommands = {
+  help: () => [
+    { c:'t-a', v:'Available commands:' },
+    { c:'t-o', v:'  hire        — why you should hire Amy 👀' },
+    { c:'t-o', v:'  joke        — a terrible dev joke 😄' },
+    { c:'t-o', v:'  whoami      — who is Amy, really?' },
+    { c:'t-o', v:'  skills      — full tech stack' },
+    { c:'t-o', v:'  projects    — side projects' },
+    { c:'t-o', v:'  experience  — work history' },
+    { c:'t-o', v:'  contact     — get in touch' },
+    { c:'t-o', v:'  secret      — 🤫' },
+    { c:'t-o', v:'  clear       — wipe the terminal' },
+    { c:'t-o', v:'  exit        — close this thing' },
+  ],
+  whoami: () => [
+    { c:'t-b', v:"Hi! I'm Amy Ng 👋" },
+    { c:'t-o', v:`${profile.title} based in ${profile.location}.` },
+    { c:'t-o', v:'I build business platforms end to end — TypeScript apps,' },
+    { c:'t-o', v:'ERP integrations, and AI-assisted workflows that stay reviewable.' },
+    { c:'t-m', v:'→ try: hire, skills, joke' },
+  ],
+  hire: () => [
+    { c:'t-a', v:'════════════════════════════════' },
+    { c:'t-a', v:'  WHY YOU SHOULD HIRE AMY' },
+    { c:'t-a', v:'════════════════════════════════' },
+    { c:'t-o', v:'' },
+    { c:'t-b', v:'✅  Owns delivery end to end' },
+    { c:'t-o', v:'    A company-wide sales platform, from back office to field app.' },
+    { c:'t-o', v:'' },
+    { c:'t-b', v:'✅  Connects systems' },
+    { c:'t-o', v:'    Dynamics NAV, HR, SSO and Power BI — one view of the data.' },
+    { c:'t-o', v:'' },
+    { c:'t-b', v:'✅  Uses AI with discipline' },
+    { c:'t-o', v:'    Standards that keep AI-generated code consistent and reviewable.' },
+    { c:'t-o', v:'' },
+    { c:'t-b', v:'✅  Started in QA' },
+    { c:'t-o', v:'    Cypress automation and test plans — she checks her own work.' },
+    { c:'t-a', v:'════════════════════════════════' },
+    { c:'t-m', v:'→ contact to reach out' },
+  ],
+  joke: () => {
+    const jokes = [
+      ['Why do programmers prefer dark mode?','Because light attracts bugs! 🐛'],
+      ['How many programmers does it take to change a light bulb?',"None — that's a hardware problem."],
+      ['A SQL query walks into a bar and sees two tables…','"Can I join you?" 😂'],
+      ["Why did Amy write `git commit -m 'final'`?",'Because \'final_v2_ACTUAL_final\' was too honest.'],
+      ["What's a developer's favourite music?",'algo-rithm and blues 🎵'],
+      ['Why do Java devs wear glasses?',"Because they don't C#! 👓"],
+      ['I told my rubber duck about a bug.','It fixed itself out of embarrassment. 🦆'],
+      ['Debugging: being the detective in a crime movie','where you are also the murderer. 🔍'],
+    ]
+    const [q, a] = jokes[Math.floor(Math.random() * jokes.length)]
+    return [{ c:'t-w', v:'😄 Dev Joke:' },{ c:'t-o', v:q },{ c:'t-o', v:'' },{ c:'t-b', v:a },{ c:'t-m', v:'→ run again for another' }]
+  },
+  skills: () => [
+    { c:'t-a', v:'Tech Stack:' },
+    ...skillGroups.map(g => ({ c:'t-o', v:`  ${g.cat.padEnd(16)}→  ${g.items.map(i => i.name).join(', ')}` })),
+    { c:'t-o', v:'  Integrations    →  Microsoft Dynamics NAV, SSO, Power BI' },
+  ],
+  projects: () => [
+    { c:'t-a', v:'Side Projects:' },
+    ...projects.flatMap((p, i) => [
+      ...(i ? [{ c:'t-o', v:'' }] : []),
+      { c:'t-b', v:`  [${p.num}] ${p.name}` },
+      { c:'t-o', v:`       ${p.short}` },
+      { c:'t-x', v:`       → ${p.github.replace('https://', '')}`, u: p.github },
+    ]),
+  ],
+  experience: () => [{ c:'t-a', v:'Work History:' }, ...careerLines],
+  contact: () => [
+    { c:'t-a', v:'Get in touch:' },
+    { c:'t-o', v:`  📧  ${profile.email}` },
+    { c:'t-x', v:`  🐙  ${profile.githubLabel}`, u: profile.github },
+    { c:'t-o', v:'' },
+    { c:'t-w', v:'  Or use the contact form on the portfolio page! 👇' },
+  ],
+  secret: () => [
+    { c:'t-m', v:'loading secret.txt…' },
+    { c:'t-o', v:'' },
+    { c:'t-w', v:"🤫 You found the terminal. That means you're" },
+    { c:'t-w', v:'   curious, thorough, and a little bit of a hacker.' },
+    { c:'t-o', v:'' },
+    { c:'t-b', v:'   Those are exactly the qualities Amy values in a team.' },
+    { c:'t-o', v:'' },
+    { c:'t-a', v:'   Coincidence? I think not. 👀' },
+    { c:'t-m', v:'→ try: hire' },
+  ],
+}
