@@ -58,7 +58,7 @@ Edit **`src/constants/index.js`**. Your profile, bio, experience, skills, projec
 
 ## Contact form (EmailJS)
 
-The form on the scroll page sends through EmailJS using the three `VITE_EMAILJS_*` variables above. Set them in `.env` locally and in Vercel for production. If any are missing, sending fails and the form shows your email address instead.
+The form on the scroll page sends through EmailJS using the three `VITE_EMAILJS_*` variables above. The older names `EMAILJS_SERVICE_ID`, `EMAILJS_TEMPLATE_ID` and `EMAILJS_API_PUBLIC_KEY` also work (these are the ones set in Vercel). Only `VITE_*` and `EMAILJS_*` variables are exposed to the browser. Set them in `.env` locally and in Vercel for production. If any are missing, sending fails and the form shows your email address instead.
 
 ## Easter egg
 

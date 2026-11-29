@@ -11,6 +11,14 @@ import {
 } from "../constants";
 import emailjs from "@emailjs/browser";
 
+// EmailJS keys: VITE_* names (local .env) or the EMAILJS_* names set in Vercel
+const env = import.meta.env;
+const EMAILJS = {
+  serviceId: env.VITE_EMAILJS_SERVICE_ID || env.EMAILJS_SERVICE_ID,
+  templateId: env.VITE_EMAILJS_TEMPLATE_ID || env.EMAILJS_TEMPLATE_ID,
+  publicKey: env.VITE_EMAILJS_PUBLIC_KEY || env.EMAILJS_API_PUBLIC_KEY,
+};
+
 /* ── SHARED SECTION HEADER ── */
 function SectionHeader({ num, title }) {
   const ref = useScrollReveal();
@@ -580,8 +588,8 @@ export function Contact() {
 
     emailjs
       .send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        EMAILJS.serviceId,
+        EMAILJS.templateId,
         {
           from_name: form.name,
           from_email: form.email,
@@ -590,7 +598,7 @@ export function Contact() {
           to_email: profile.email,
           reply_to: form.email,
         },
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
+        EMAILJS.publicKey,
       )
       .then(() => {
         setLoading(false);
