@@ -586,7 +586,9 @@ export function Contact() {
           from_name: form.name,
           from_email: form.email,
           message: form.message,
-          to_name: "Amy",
+          to_name: profile.firstName,
+          to_email: profile.email,
+          reply_to: form.email,
         },
         import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
       )
