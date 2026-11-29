@@ -18,7 +18,7 @@ export const profile = {
   // Rotating typewriter roles in the hero
   roles: ['Software Developer', 'Full Stack Developer', 'AI-Assisted Development', 'System Integration'],
   heroTagline:
-    'Building company-wide business platforms end to end — from ERP integrations to browser apps for field teams — with AI as a disciplined part of the workflow.',
+    'Software developer building business systems and integrations, using AI as an assistant in day-to-day development.',
   quote:
     '"Good software is clear, reliable, and easy to change — and AI should make it more so, not less."',
   about: [
