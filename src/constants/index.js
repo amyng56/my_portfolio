@@ -23,7 +23,7 @@ export const profile = {
     '"Good software is clear, reliable, and easy to change — and AI should make it more so, not less."',
   about: [
     "Hi, I'm Amy — a software developer who started in QA automation and grew into full stack development. I care about software that works, and about the tests and structure that keep it working.",
-    'Today I own end-to-end delivery of a company-wide sales platform: back office, field-sales web app, and integrations with ERP, HR and single sign-on. I also helped move my team from PHP to a modern TypeScript stack, and introduced AI-assisted development standards so AI-generated code stays consistent and reviewable.',
+    'Today I own end-to-end delivery of a company-wide sales platform: back office, field-sales web app, and integrations with ERP, HR and single sign-on. I also helped migrate from PHP to a modern TypeScript stack, and introduced AI-assisted development standards so AI-generated code stays consistent and reviewable.',
   ],
 }
 
