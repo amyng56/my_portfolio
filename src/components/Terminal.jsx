@@ -15,6 +15,7 @@ export default function Terminal({ open, onClose }) {
   const inputRef = useRef(null)
   const histRef  = useRef([])
   const hIdxRef  = useRef(-1)
+  const openedAt = useRef(0)
 
   function esc(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') }
 
@@ -94,7 +95,7 @@ export default function Terminal({ open, onClose }) {
   }
 
   useEffect(() => {
-    if (open) boot()
+    if (open) { openedAt.current = Date.now(); boot() }
   }, [open])
 
   useEffect(() => {
@@ -104,7 +105,10 @@ export default function Terminal({ open, onClose }) {
   }, [onClose])
 
   return (
-    <div className={`term-overlay ${open ? 'open' : ''}`} onClick={e => e.target === e.currentTarget && onClose()}>
+    <div className={`term-overlay ${open ? 'open' : ''}`} onClick={e => {
+      // Ignore the backdrop for a moment after opening, so an extra click on the logo doesn't close it straight away
+      if (e.target === e.currentTarget && Date.now() - openedAt.current > 1000) onClose()
+    }}>
       <div className="term-box">
         {/* Title bar */}
         <div className="flex items-center justify-between px-4 py-2 border-b" style={{ background:'#101810', borderColor:'#1e2e1e' }}>
