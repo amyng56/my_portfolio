@@ -417,7 +417,7 @@ export function Projects() {
     >
       <div className="max-w-screen-xl mx-auto px-6 md:px-14 py-24 md:py-32">
         <SectionHeader num="04" title="Projects" />
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {projects.map((p, i) => (
             <ProjectCard key={p.num} p={p} delay={i * 100} />
           ))}
@@ -522,8 +522,9 @@ function ProjectCard({ p, delay }) {
                     </span>
                   ))}
                 </div>
+                {p.link && (
                 <a
-                  href={p.github}
+                  href={p.link.url}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 font-mono text-xs font-bold tracking-widest uppercase transition-all duration-200"
@@ -537,8 +538,9 @@ function ProjectCard({ p, delay }) {
                     e.currentTarget.style.gap = ".5rem";
                   }}
                 >
-                  View on GitHub →
+                  {p.link.label} →
                 </a>
+                )}
               </div>
   );
 }

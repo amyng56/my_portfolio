@@ -556,14 +556,14 @@ const WIN_CONTENT = {
   projects: {
     title: 'Projects', w: 580, h: 540,
     html: `<div style="padding:2rem 2.25rem;color:#e8f0e6;font-family:'Syne',sans-serif">
-      ${WC.title('Side <em style="font-style:italic;color:#7abd78">Projects</em>', `${projects.length} projects · ${esc(profile.githubLabel)}`)}
+      ${WC.title('Side <em style="font-style:italic;color:#7abd78">Projects</em>', `${projects.length} Chrome extensions`)}
       ${projects.map(p=>`
         <div class="dk-card">
           <div style="font-family:'DM Mono',monospace;font-size:.625rem;color:#7abd78;letter-spacing:.15em;margin-bottom:.4rem">${esc(p.num)} /</div>
           <div style="font-family:'Cormorant Garamond',serif;font-size:1.375rem;font-weight:700;color:#fff;margin-bottom:.5rem">${esc(p.name)}</div>
           <div style="font-size:.8125rem;color:rgba(232,240,230,.65);line-height:1.65;margin-bottom:.75rem">${esc(p.desc)}</div>
           <div style="margin-bottom:.75rem">${p.tags.map(t=>WC.tag(esc(t))).join('')}</div>
-          <a href="${p.github}" target="_blank" rel="noreferrer" style="font-family:'DM Mono',monospace;font-size:.6875rem;color:#7abd78;text-decoration:none;letter-spacing:.1em">View on GitHub →</a>
+          ${p.link ? `<a href="${p.link.url}" target="_blank" rel="noreferrer" style="font-family:'DM Mono',monospace;font-size:.6875rem;color:#7abd78;text-decoration:none;letter-spacing:.1em">${esc(p.link.label)} →</a>` : ''}
         </div>
       `).join('')}
     </div>`

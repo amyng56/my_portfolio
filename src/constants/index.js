@@ -154,33 +154,23 @@ export const skillGroups = [
 // Plain-text skill list (resume window + terminal)
 export const skillList = skillGroups.flatMap(g => g.items.map(i => i.name))
 
+// link: { label, url } or null. Add a Chrome Web Store or GitHub URL when one is public.
 export const projects = [
   {
     num: '01',
-    name: 'Dreamscape',
-    short: 'MERN + OpenAI dream journal',
-    desc: 'A web application for recording and sharing dreams, using AI to visualise and interpret them. Built on the MERN stack with OpenAI integration.',
-    tags: ['MERN', 'MongoDB', 'OpenAI', 'React'],
-    github: 'https://github.com/amyng56/dreamscape',
-    live: null,
+    name: 'YouTube Percentage Tracker',
+    short: 'Chrome extension for YouTube progress, queue and watch stats',
+    desc: 'A Chrome extension that tracks YouTube progress in real time, with chapter detection, one-click playback speed, a To-Watch queue with total time remaining, watch history and stats. It works from a popup, a side panel or a full dashboard with daily watch-time charts and streaks, and all data stays on the device.',
+    tags: ['Chrome Extension', 'Manifest V3', 'JavaScript', 'Side Panel'],
+    link: null,
   },
   {
     num: '02',
-    name: 'Fanamy LMS',
-    short: 'Django + React learning management system',
-    desc: 'A learning management system for teachers, guardians and young learners, giving a systematic way to teach, assist and track learning.',
-    tags: ['Django', 'React', 'Redux', 'Python'],
-    github: 'https://github.com/amyng56/FANAMY-LMS',
-    live: null,
-  },
-  {
-    num: '03',
-    name: 'Museum Simulator',
-    short: 'JavaFX multithreaded simulation',
-    desc: "A multithreaded program simulating a museum's operations — visitors, entrances and exhibits running concurrently with Java's concurrency model and JavaFX.",
-    tags: ['JavaFX', 'SceneBuilder', 'Concurrency', 'Java'],
-    github: 'https://github.com/ashleychong/Concurrent-Museum-Simulator',
-    live: null,
+    name: 'Rate Watcher',
+    short: 'Chrome extension + Node.js API for CIMB SGD → MYR rate alerts',
+    desc: 'A Chrome extension that sends a notification when the CIMB SGD → MYR exchange rate hits your target. A Node.js backend scrapes the rate with Cheerio and caches it, and the extension checks it on a schedule. It also has an on-page widget, a trend chart, pause and resume, and light and dark modes.',
+    tags: ['Chrome Extension', 'Node.js', 'Express', 'Cheerio'],
+    link: null,
   },
 ]
 
@@ -192,7 +182,7 @@ export const stats = [
 
 export const marqueeItems = [
   'TypeScript', 'React', 'Node.js', 'AI-Assisted Development', 'Laravel', 'PHP',
-  'Dynamics NAV', 'Power BI', 'SSO', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python', 'Django',
+  'Dynamics NAV', 'Power BI', 'SSO', 'Chrome Extensions', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python',
 ]
 
 const careerLines = experiences.flatMap((e, i) => [
@@ -266,7 +256,7 @@ export const terminalCommands = {
       ...(i ? [{ c:'t-o', v:'' }] : []),
       { c:'t-b', v:`  [${p.num}] ${p.name}` },
       { c:'t-o', v:`       ${p.short}` },
-      { c:'t-x', v:`       → ${p.github.replace('https://', '')}`, u: p.github },
+      ...(p.link ? [{ c:'t-x', v:`       → ${p.link.label}`, u: p.link.url }] : []),
     ]),
   ],
   experience: () => [{ c:'t-a', v:'Work History:' }, ...careerLines],
