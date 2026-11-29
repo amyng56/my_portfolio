@@ -436,7 +436,7 @@ export function Projects() {
     >
       <div className="max-w-screen-xl mx-auto px-6 md:px-14 py-24 md:py-32">
         <SectionHeader num="04" title="Projects" />
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-3 gap-6">
           {projects.map((p, i) => (
             <ProjectCard key={p.num} p={p} delay={i * 100} />
           ))}

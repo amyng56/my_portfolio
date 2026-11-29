@@ -169,23 +169,31 @@ export const skillGroups = [
 // Plain-text skill list (resume window + terminal)
 export const skillList = skillGroups.flatMap(g => g.items.map(i => i.name))
 
-// link: { label, url } or null. Add a Chrome Web Store or GitHub URL when one is public.
+// link: { label, url } or null.
 export const projects = [
   {
     num: '01',
+    name: 'MY Seat Watch',
+    short: 'Chrome extension for KTMB train seat alerts',
+    desc: 'A Chrome extension that watches train seat availability on KTMB’s KITS site and alerts you when the seats you want open up. It plans split-ticket journeys when direct trains are sold out, and sends optional Telegram alerts through a Cloudflare Worker relay. It only reads pages: you always book yourself.',
+    tags: ['TypeScript', 'Preact', 'Cloudflare Workers', 'Telegram Bot'],
+    link: { label: 'Chrome Web Store', url: 'https://chromewebstore.google.com/detail/my-seat-watch/dddpodhflinkekomiidjfmjcgnhpnjgf' },
+  },
+  {
+    num: '02',
     name: 'YouTube Percentage Tracker',
     short: 'Chrome extension for YouTube progress, queue and watch stats',
     desc: 'A Chrome extension that tracks YouTube progress in real time, with chapter detection, one-click playback speed, a To-Watch queue with total time remaining, watch history and stats. It works from a popup, a side panel or a full dashboard with daily watch-time charts and streaks, and all data stays on the device.',
     tags: ['Chrome Extension', 'Manifest V3', 'JavaScript', 'Side Panel'],
-    link: null,
+    link: { label: 'Chrome Web Store', url: 'https://chromewebstore.google.com/detail/youtube-percentage-tracke/bekongddebkdppffgakajpbjpdmhmafg' },
   },
   {
-    num: '02',
+    num: '03',
     name: 'Rate Watcher',
     short: 'Chrome extension + Node.js API for CIMB SGD → MYR rate alerts',
     desc: 'A Chrome extension that sends a notification when the CIMB SGD → MYR exchange rate hits your target. A Node.js backend scrapes the rate with Cheerio and caches it, and the extension checks it on a schedule. It also has an on-page widget, a trend chart, pause and resume, and light and dark modes.',
     tags: ['Chrome Extension', 'Node.js', 'Express', 'Cheerio'],
-    link: null,
+    link: { label: 'Chrome Web Store', url: 'https://chromewebstore.google.com/detail/rate-watcher-cimb-sgd-%E2%86%92-m/jgfmjmlndiapeofgfhgncfafhoneepgk' },
   },
 ]
 
