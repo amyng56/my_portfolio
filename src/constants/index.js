@@ -10,7 +10,7 @@ export const profile = {
   name:      'Amy Ng',
   title:     'Software Developer',
   location:  'Singapore',
-  email:     'amyng.zip@gmail.com',
+  email:     'amyng.dev@gmail.com',
   github:    'https://github.com/amyng56',
   githubLabel: 'github.com/amyng56',
   // Set to true to show the "Open to work" badges
