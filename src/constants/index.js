@@ -51,8 +51,11 @@ export const experiences = [
     title: 'Software Developer',
     company: 'YSQ International',
     country: YSQ_LOCATION,
-    summary: 'Company-wide sales platform, ERP integrations, TypeScript migration, AI-assisted development standards.',
+    summary: 'Internal applications in Laravel and TypeScript, company-wide sales platform, ERP integrations, AI-assisted development standards.',
     points: [
+      'Continuously develop internal applications, implementing backend features and RESTful APIs using PHP with Laravel.',
+      'Maintain APIs using TypeScript for frontend integration.',
+      'Collaborate closely with frontend developers and the team lead to align on requirements and ensure timely delivery.',
       'Own end-to-end delivery of a company-wide sales platform that replaces an outsourced system: a back office for head office and regional markets, plus a web app for field sales teams.',
       'Moved field sales from native mobile apps to a browser app, so updates reach the sales force immediately instead of waiting on app-store releases.',
       'Connected the platform to the ERP (Microsoft Dynamics NAV), HR and single sign-on.',
