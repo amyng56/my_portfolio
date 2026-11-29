@@ -9,7 +9,7 @@ export const profile = {
   lastName:  'Ng',
   name:      'Amy Ng',
   title:     'Software Developer',
-  location:  'Malaysia',
+  location:  'Singapore',
   email:     'amyng.zip@gmail.com',
   github:    'https://github.com/amyng56',
   githubLabel: 'github.com/amyng56',
@@ -42,9 +42,8 @@ export const services = [
   { num: '04', title: 'QA & Test Automation',    badge: 'QA'          },
 ]
 
-// TODO: fill in YSQ location and start month/year below.
-const YSQ_START    = 'Start month/year'
-const YSQ_LOCATION = 'Location'
+const YSQ_START    = 'Sep 2024'
+const YSQ_LOCATION = 'Singapore 🇸🇬'
 
 export const experiences = [
   {
@@ -175,7 +174,7 @@ export const projects = [
 ]
 
 export const stats = [
-  ['3+', 'Years exp.'],
+  ['4+', 'Years exp.'],
   [`${skillList.length}+`, 'Technologies'],
   [String(projects.length), 'Side projects'],
 ]
