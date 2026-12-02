@@ -419,7 +419,14 @@ const TERM_CMDS = {
   exit: () => [{c:'t-m',v:'Close this window with the red button ↖'}],
 }
 
-const ASCII = ['   _____                 ','  /  _  \\  ___ ___  ___ ','  /  /_\\  \\/  _` |  \\/  /','  /    |    \\ (_| |>    < ','  \\____|__  /\\__, /__/\\_ \\','           \\/  |_|      \\/']
+const ASCII = [
+  "    _                    ",
+  "   / \\   _ __ ___  _   _ ",
+  "  / _ \\ | '_ ` _ \\| | | |",
+  " / ___ \\| | | | | | |_| |",
+  "/_/   \\_\\_| |_| |_|\\__, |",
+  "                   |___/ ",
+]
 
 function TerminalBody() {
   const bodyRef = useRef(null)
@@ -431,7 +438,7 @@ function TerminalBody() {
   function esc(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;') }
   function al(cls, text, url) {
     const b = bodyRef.current; if (!b) return
-    const d = document.createElement('div'); d.className = 'term-line'
+    const d = document.createElement('div'); d.className = cls === 't-as' ? 'term-line t-ascii' : 'term-line'
     if (url) d.innerHTML = `<span style="color:#7abd78;text-decoration:underline;cursor:pointer" onclick="window.open('${url}','_blank')">${esc(text)}</span>`
     else     d.innerHTML = `<span class="${cls}">${esc(text)}</span>`
     b.appendChild(d); b.scrollTop = 9999
@@ -469,7 +476,7 @@ function TerminalBody() {
         .term-line{margin-bottom:.18rem;line-height:1.6;white-space:pre-wrap;word-break:break-word;font-size:.8rem;color:#b0cead}
         .t-a{color:#7abd78;font-weight:500}.t-b{color:#c8e8c6;font-weight:500}
         .t-o{color:#8ab488}.t-m{color:#3e5e3c}.t-w{color:#c9a84a}
-        .t-e{color:#c94a4a}.t-as{color:#2e4e2c;font-size:.72rem;line-height:1.2}
+        .t-e{color:#c94a4a}.t-as{color:#5c9e5a;font-size:.72rem}.term-line.t-ascii{line-height:1.15;margin-bottom:0;white-space:pre}
       `}</style>
       <div ref={bodyRef} className="flex-1 overflow-y-auto p-5" style={{ scrollbarWidth:'thin',scrollbarColor:'#2a3e2a transparent' }}/>
       <div className="flex items-center gap-2 px-5 py-3 flex-shrink-0" style={{ borderTop:'1px solid #1a2a1a' }}>

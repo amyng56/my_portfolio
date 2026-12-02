@@ -198,7 +198,8 @@
   .t-w  { color: #c9a84a; } .t-e { color: #c94a4a; }
   .t-b  { color: #c8e8c6; font-weight: 500; }
   .t-x  { color: #7abd78; text-decoration: underline; cursor: pointer; }
-  .t-as { color: #2e4e2c; font-size: .72rem; line-height: 1.2; }
+  .t-as { color: #5c9e5a; font-size: .72rem; }
+  .t-line.t-ascii { line-height: 1.15; margin-bottom: 0; white-space: pre; }
 
   /* logo-hint bubble */
   .logo-hint {

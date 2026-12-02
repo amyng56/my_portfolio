@@ -2,12 +2,12 @@ import { useEffect, useRef, useState } from 'react'
 import { terminalCommands } from '../constants'
 
 const ASCII = [
-  '   _____                 ',
-  '  /  _  \\  ___ ___  ___ ',
-  '  /  /_\\  \\/  _` |  \\/  /',
-  '  /    |    \\ (_| |>    < ',
-  '  \\____|__  /\\__, /__/\\_ \\',
-  '           \\/  |_|      \\/',
+  "    _                    ",
+  "   / \\   _ __ ___  _   _ ",
+  "  / _ \\ | '_ ` _ \\| | | |",
+  " / ___ \\| | | | | | |_| |",
+  "/_/   \\_\\_| |_| |_|\\__, |",
+  "                   |___/ ",
 ]
 
 export default function Terminal({ open, onClose }) {
@@ -23,7 +23,7 @@ export default function Terminal({ open, onClose }) {
     const body = bodyRef.current
     if (!body) return
     const d = document.createElement('div')
-    d.className = `t-line`
+    d.className = cls === 't-as' ? 't-line t-ascii' : 't-line'
     if (url) d.innerHTML = `<span class="t-x" onclick="window.open('${url}','_blank')">${esc(text)}</span>`
     else      d.innerHTML = `<span class="${cls}">${esc(text)}</span>`
     body.appendChild(d)
