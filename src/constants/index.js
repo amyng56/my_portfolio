@@ -23,7 +23,7 @@ export const profile = {
     '"Good software is clear, reliable, and easy to change — and AI should make it more so, not less."',
   about: [
     "Hi, I'm Amy — a software developer who started in QA automation and grew into full stack development. I care about software that works, and about the tests and structure that keep it working.",
-    'Today I own end-to-end delivery of a company-wide sales platform: back office, field-sales web app, and integrations with ERP, HR and single sign-on. I also helped migrate from PHP to a modern TypeScript stack, and introduced AI-assisted development standards so AI-generated code stays consistent and reviewable.',
+    'Today I own end-to-end delivery of a company-wide sales platform, a back office and a field-sales web app, and build the system and data integrations that connect it to the rest of the business. I also helped migrate from PHP to a modern TypeScript stack and introduced AI-assisted development standards.',
   ],
 }
 
@@ -38,7 +38,7 @@ export const navLinks = [
 export const services = [
   { num: '01', title: 'Full Stack Development',  badge: 'Full Stack'  },
   { num: '02', title: 'AI-Assisted Development', badge: 'AI'          },
-  { num: '03', title: 'System Integration',      badge: 'ERP · SSO'   },
+  { num: '03', title: 'System & Data Integration', badge: 'Integration' },
   { num: '04', title: 'QA & Test Automation',    badge: 'QA'          },
 ]
 
@@ -51,17 +51,16 @@ export const experiences = [
     title: 'Software Developer',
     company: 'YSQ International',
     country: YSQ_LOCATION,
-    summary: 'Internal applications in Laravel and TypeScript, company-wide sales platform, ERP integrations, AI-assisted development standards.',
+    summary: 'Internal applications in Laravel and TypeScript, company-wide sales platform, system and data integration, AI-assisted development.',
     points: [
       'Continuously develop internal applications, implementing backend features and RESTful APIs using PHP with Laravel.',
       'Maintain APIs using TypeScript for frontend integration.',
       'Collaborate closely with frontend developers and the team lead to align on requirements and ensure timely delivery.',
       'Own end-to-end delivery of a company-wide sales platform that replaces an outsourced system: a back office for head office and regional markets, plus a web app for field sales teams.',
       'Moved field sales from native mobile apps to a browser app, so updates reach the sales force immediately instead of waiting on app-store releases.',
-      'Connected the platform to the ERP (Microsoft Dynamics NAV), HR and single sign-on.',
-      'Maintain the master data hub that feeds ERP data to business apps, and support the trademark and sample-inventory systems.',
-      'Helped move the team from PHP to a modern TypeScript stack and introduced AI-assisted development standards that keep AI-generated code consistent and reviewable.',
-      'Initiated and built an AI meeting-notes tool, then handed it over to a colleague to run.',
+      'Built system and data integrations connecting the platform to the company’s other business systems.',
+      'Maintain the master data hub that keeps data in sync across business apps, and support the trademark and sample-inventory systems.',
+      'Helped move the team from PHP to a modern TypeScript stack and introduced AI-assisted development standards.',
     ],
   },
   {
@@ -159,8 +158,8 @@ export const skillGroups = [
   {
     cat: 'Integrations',
     items: [
-      { name: 'Microsoft Dynamics NAV' },
-      { name: 'Single Sign-On (SSO)' },
+      { name: 'System Integration' },
+      { name: 'Data Integration' },
       { name: 'REST APIs' },
     ],
   },
@@ -205,7 +204,7 @@ export const stats = [
 
 export const marqueeItems = [
   'TypeScript', 'React', 'Node.js', 'AI-Assisted Development', 'Laravel', 'PHP',
-  'Dynamics NAV', 'SSO', 'Chrome Extensions', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python',
+  'System Integration', 'Data Integration', 'Chrome Extensions', 'MySQL', 'Redis', 'Cypress', 'Docker', 'Python',
 ]
 
 const careerLines = experiences.flatMap((e, i) => [
@@ -232,7 +231,7 @@ export const terminalCommands = {
     { c:'t-b', v:"Hi! I'm Amy Ng 👋" },
     { c:'t-o', v:`${profile.title} based in ${profile.location}.` },
     { c:'t-o', v:'I build business platforms end to end — TypeScript apps,' },
-    { c:'t-o', v:'ERP integrations, and AI-assisted workflows that stay reviewable.' },
+    { c:'t-o', v:'system and data integrations, and AI-assisted development.' },
     { c:'t-m', v:'→ try: hire, skills, joke' },
   ],
   hire: () => [
@@ -244,10 +243,10 @@ export const terminalCommands = {
     { c:'t-o', v:'    A company-wide sales platform, from back office to field app.' },
     { c:'t-o', v:'' },
     { c:'t-b', v:'✅  Connects systems' },
-    { c:'t-o', v:'    Dynamics NAV, HR and SSO, all wired into one platform.' },
+    { c:'t-o', v:'    System and data integrations across the business.' },
     { c:'t-o', v:'' },
     { c:'t-b', v:'✅  Uses AI with discipline' },
-    { c:'t-o', v:'    Standards that keep AI-generated code consistent and reviewable.' },
+    { c:'t-o', v:'    Introduced AI-assisted development standards.' },
     { c:'t-o', v:'' },
     { c:'t-b', v:'✅  Started in QA' },
     { c:'t-o', v:'    Cypress automation and test plans — she checks her own work.' },
