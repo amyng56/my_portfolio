@@ -153,23 +153,28 @@
   }
 
   /* Logo tooltip */
+  /* Anchored to the logo's left edge so it never runs off-screen; plain text, not the logo's italic serif */
   .logo-tooltip {
-    position: absolute; top: calc(100% + 10px); left: 50%;
-    transform: translateX(-50%) translateY(4px);
+    position: absolute; top: calc(100% + 12px); left: 0;
+    transform: translateY(4px);
     background: #0b120b; color: #7abd78;
-    font-family: 'DM Mono', monospace;
-    font-size: .6rem; letter-spacing: .14em;
-    white-space: nowrap; padding: .35rem .75rem;
+    font-family: 'DM Mono', monospace; font-style: normal; font-weight: 400;
+    font-size: .625rem; line-height: 1; letter-spacing: .08em;
+    white-space: nowrap; padding: .55rem .8rem; border-radius: 4px;
     border: 1px solid #3a5a38;
+    box-shadow: 0 6px 20px rgba(0,0,0,.25);
     pointer-events: none; opacity: 0;
     transition: opacity .25s, transform .25s; z-index: 600;
   }
+  /* Arrow: filled square rotated 45°, sharing the tooltip's border */
   .logo-tooltip::before {
-    content: ''; position: absolute; bottom: 100%; left: 50%;
-    transform: translateX(-50%);
-    border: 5px solid transparent; border-bottom-color: #3a5a38;
+    content: ''; position: absolute; top: -5px; left: 1.1rem;
+    width: 8px; height: 8px; background: #0b120b;
+    border-left: 1px solid #3a5a38; border-top: 1px solid #3a5a38;
+    transform: rotate(45deg);
   }
-  .logo-glitch:hover .logo-tooltip { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .logo-glitch:hover .logo-tooltip { opacity: 1; transform: none; }
+  @media not all and (hover: hover) { .logo-tooltip { display: none; } }
 
   /* ── TERMINAL ── */
   .term-overlay {
